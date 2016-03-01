@@ -57,4 +57,8 @@ unless it is overwritten')
 console.log('Variables can also be called in the 
 code section by wrapping them in @ symbols')
 }
+/*_ <!3=^^1 + 1 + 1!> example@3@.js _*/
+()=>{
+console.log('variables will be evaluated if they start with ^^')
+}
 ````
